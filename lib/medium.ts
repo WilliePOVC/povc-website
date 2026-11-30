@@ -150,7 +150,7 @@ function parseItems(xml: string): BlogPost[] {
 // Normalize a Medium URL to its slug-id so the same post from the live feed and
 // the curated archive dedupe cleanly (strip query params and trailing slashes).
 // Featured blog post pin (Medium slug-id, lowercase).
-const PINNED_FEATURED_SLUG = 'people-dont-buy-ai-they-buy-better-products-84c63865de57';
+const PINNED_FEATURED_SLUG = 'an-era-of-low-hanging-fruit-42101304f384';
 
 function urlKey(url: string): string {
   return url
