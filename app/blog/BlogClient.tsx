@@ -50,7 +50,8 @@ export default function BlogClient({ posts }: Props) {
             href={featured.url}
             target="_blank"
             rel="noopener noreferrer"
-            className={`${styles.featured} reveal ${!showFeatured ? styles.featHidden : ''}`}
+            className={`${styles.featured} reveal`}
+            style={showFeatured ? undefined : { display: 'none' }}
             aria-hidden={!showFeatured}
             tabIndex={!showFeatured ? -1 : undefined}
           >
