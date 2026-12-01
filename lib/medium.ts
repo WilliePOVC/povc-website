@@ -92,8 +92,11 @@ function extractExcerpt(htmlContent: string): string {
     .replace(/<style[^>]*>[\s\S]*?<\/style>/gi, '')
     .replace(/<script[^>]*>[\s\S]*?<\/script>/gi, '')
     .replace(/<figure[^>]*>[\s\S]*?<\/figure>/gi, '')
+    // Drop the leading "By: Author Name" byline paragraph Medium posts open with.
+    .replace(/^\s*(?:<h\d[^>]*>[\s\S]*?<\/h\d>\s*)?<p[^>]*>\s*(?:<[^>]+>\s*)*by:?\s[\s\S]*?<\/p>/i, '')
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
+    .replace(/\s+([,.;:!?])/g, '$1')
     .trim();
   return text.slice(0, 220).trim() + (text.length > 220 ? '...' : '');
 }
