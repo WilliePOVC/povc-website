@@ -18,6 +18,7 @@ export const EPISODE_LINKS: Record<string, { spotify?: string; apple?: string }>
   },
   KxoGPIOfbv4: {
     spotify: 'https://open.spotify.com/episode/4qVDhHEs1D9OVGFs4cSKrn',
+    apple: 'https://podcasts.apple.com/us/podcast/first-press-by-press-on-ventures/id6815350094?i=1000805117922',
   },
   islpUulylHQ: {
     spotify: 'https://open.spotify.com/episode/1bN6iqSc7QLVhKWvlTXCgH',
