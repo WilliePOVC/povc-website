@@ -1,15 +1,160 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
- <link rel="self" href="http://www.youtube.com/feeds/videos.xml?playlist_id=UULFBZ2His5V_nTxXtBc4cxeUA"/>
- <id>yt:playlist:UULFBZ2His5V_nTxXtBc4cxeUA</id>
- <yt:playlistId>UULFBZ2His5V_nTxXtBc4cxeUA</yt:playlistId>
- <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
- <title>Videos</title>
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCBZ2His5V_nTxXtBc4cxeUA"/>
+ <id>yt:channel:BZ2His5V_nTxXtBc4cxeUA</id>
+ <yt:channelId>BZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+ <title>First Press by Press On Ventures</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA"/>
  <author>
   <name>First Press by Press On Ventures</name>
   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
  </author>
- <published>2026-09-23T17:44:15+00:00</published>
+ <published>2026-09-10T17:28:11+00:00</published>
+ <entry>
+  <id>yt:video:KxoGPIOfbv4</id>
+  <yt:videoId>KxoGPIOfbv4</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>Influencer Marketing with Poster Child CEO James Brownstein 𝖨 First Press Ep. 06</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=KxoGPIOfbv4"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-12-01T19:39:33+00:00</published>
+  <updated>2026-12-01T19:42:58+00:00</updated>
+  <media:group>
+   <media:title>Influencer Marketing with Poster Child CEO James Brownstein 𝖨 First Press Ep. 06</media:title>
+   <media:content url="https://www.youtube.com/v/KxoGPIOfbv4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KxoGPIOfbv4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Influencer marketing has grown from one-off sponsored posts into a core channel for consumer brands. As creators become some of the most trusted voices in how people discover and buy products, getting it right matters more than ever.
+
+On Episode 06 of First Press, a Press On Ventures podcast, Madeline Litvack and Josh Neckes sit down with James Brownstein, CEO of Poster Child, to break down influencer marketing: how the creator economy has changed the way consumer brands launch and grow and how start ups should think about partnering with creators while having limited marketing budgets.
+
+Learn more about Press On Ventures: https://presson.vc
+Learn more about Poster Child: https://posterchildagency.com
+
+First Press is a video podcast from Press On Ventures, an operator-led early-stage fund investing in consumer brands. Each episode features founders, operators, and category deep dives on where consumer is going next.</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="2"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:X3Zf6htocFs</id>
+  <yt:videoId>X3Zf6htocFs</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>How do you create a Moat around your business?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/X3Zf6htocFs"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-11-20T17:58:23+00:00</published>
+  <updated>2026-11-24T19:24:05+00:00</updated>
+  <media:group>
+   <media:title>How do you create a Moat around your business?</media:title>
+   <media:content url="https://www.youtube.com/v/X3Zf6htocFs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/X3Zf6htocFs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Press On Ventures' GP Willie Litvack explains how to think about establishing Moats in a world in which development moats are easier to disrupt than ever before.</media:description>
+   <media:community>
+    <media:starRating count="46" average="5.00" min="1" max="5"/>
+    <media:statistics views="365"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:aOemZ5Rik6M</id>
+  <yt:videoId>aOemZ5Rik6M</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>AI Needs Fresh, Human Content to power AEO</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/aOemZ5Rik6M"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-11-18T20:08:07+00:00</published>
+  <updated>2026-11-25T22:06:55+00:00</updated>
+  <media:group>
+   <media:title>AI Needs Fresh, Human Content to power AEO</media:title>
+   <media:content url="https://www.youtube.com/v/aOemZ5Rik6M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/aOemZ5Rik6M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Press On Ventures talks with Jake Makler to learn why all content written from 2023 and beyond is &quot;suspect&quot; and what AEO is looking for next.</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="187"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xxQoPhQUYAE</id>
+  <yt:videoId>xxQoPhQUYAE</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>Agentic Recruiting for Start Ups</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xxQoPhQUYAE"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-11-17T04:02:08+00:00</published>
+  <updated>2026-11-24T22:16:15+00:00</updated>
+  <media:group>
+   <media:title>Agentic Recruiting for Start Ups</media:title>
+   <media:content url="https://www.youtube.com/v/xxQoPhQUYAE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xxQoPhQUYAE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>We at Press On Ventures built an agentic skill in order to support recruiting for our portfolio companies.</media:description>
+   <media:community>
+    <media:starRating count="21" average="5.00" min="1" max="5"/>
+    <media:statistics views="228"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:x5Y608hri9Y</id>
+  <yt:videoId>x5Y608hri9Y</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>Scout is training AI Agents to de-influence purchasing decisions</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/x5Y608hri9Y"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-11-17T03:55:45+00:00</published>
+  <updated>2026-11-29T18:58:54+00:00</updated>
+  <media:group>
+   <media:title>Scout is training AI Agents to de-influence purchasing decisions</media:title>
+   <media:content url="https://www.youtube.com/v/x5Y608hri9Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/x5Y608hri9Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Scout CEO Ethan Arpi coined the concept of &quot;De-Influence&quot;, a concept he's using to train AI agents to earn your trust by talking you *out* of buying decisions.</media:description>
+   <media:community>
+    <media:starRating count="15" average="5.00" min="1" max="5"/>
+    <media:statistics views="148"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XqR5vWDrV50</id>
+  <yt:videoId>XqR5vWDrV50</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>Pro Tip: Bootstrap It.</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/XqR5vWDrV50"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-11-17T03:16:02+00:00</published>
+  <updated>2026-11-30T04:55:38+00:00</updated>
+  <media:group>
+   <media:title>Pro Tip: Bootstrap It.</media:title>
+   <media:content url="https://www.youtube.com/v/XqR5vWDrV50?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XqR5vWDrV50/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Press On Ventures Co-Founder Willie Litvack shares his thoughts on when it's better to just bootstrap it rather than raise money.</media:description>
+   <media:community>
+    <media:starRating count="38" average="5.00" min="1" max="5"/>
+    <media:statistics views="1579"/>
+   </media:community>
+  </media:group>
+ </entry>
  <entry>
   <id>yt:video:islpUulylHQ</id>
   <yt:videoId>islpUulylHQ</yt:videoId>
@@ -21,7 +166,7 @@
    <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
   </author>
   <published>2026-11-09T17:28:23+00:00</published>
-  <updated>2026-11-09T17:55:54+00:00</updated>
+  <updated>2026-11-26T11:09:29+00:00</updated>
   <media:group>
    <media:title>The AEO Playbook with Jake Makler | First Press Ep. 05</media:title>
    <media:content url="https://www.youtube.com/v/islpUulylHQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -34,8 +179,8 @@ Learn more about Press On Ventures: https://presson.vc
 
 First Press is a video podcast from Press On Ventures, an operator-led early-stage fund investing in consumer brands. Each episode features founders, operators, and category deep dives on where consumer is going next.</media:description>
    <media:community>
-    <media:starRating count="1" average="5.00" min="1" max="5"/>
-    <media:statistics views="1"/>
+    <media:starRating count="72" average="5.00" min="1" max="5"/>
+    <media:statistics views="1934"/>
    </media:community>
   </media:group>
  </entry>
@@ -50,7 +195,7 @@ First Press is a video podcast from Press On Ventures, an operator-led early-sta
    <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
   </author>
   <published>2026-11-04T20:01:59+00:00</published>
-  <updated>2026-11-06T16:23:51+00:00</updated>
+  <updated>2026-11-18T21:26:16+00:00</updated>
   <media:group>
    <media:title>Willie Litvack on Building and Investing at Press On Ventures | First Press Ep. 04</media:title>
    <media:content url="https://www.youtube.com/v/a7iTuJGYkQA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -61,8 +206,100 @@ Learn more about Press On Ventures: https://presson.vc
 
 First Press is a video podcast from Press On Ventures, an operator-led early-stage fund investing in consumer brands. Each episode features founders, operators, and category deep dives on where consumer is going next.</media:description>
    <media:community>
-    <media:starRating count="2" average="5.00" min="1" max="5"/>
-    <media:statistics views="77"/>
+    <media:starRating count="156" average="5.00" min="1" max="5"/>
+    <media:statistics views="4915"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bIhpmbamtdQ</id>
+  <yt:videoId>bIhpmbamtdQ</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>Building with purpose from the CEO of @cofertility</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/bIhpmbamtdQ"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-10-13T22:47:33+00:00</published>
+  <updated>2026-11-13T16:38:35+00:00</updated>
+  <media:group>
+   <media:title>Building with purpose from the CEO of @cofertility</media:title>
+   <media:content url="https://www.youtube.com/v/bIhpmbamtdQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bIhpmbamtdQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Lauren Makler, CEO of @cofertility , talks about building with purpose. She shared how the mission shapes product and growth decisions and what it takes to win trust in a deeply personal category.</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="111"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:G9NP03gQGxE</id>
+  <yt:videoId>G9NP03gQGxE</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>The Data Moat-- brand building best practices in the age of AI from the CEO of Scout, @EthanArpi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/G9NP03gQGxE"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-10-13T22:43:20+00:00</published>
+  <updated>2026-11-29T11:59:40+00:00</updated>
+  <media:group>
+   <media:title>The Data Moat-- brand building best practices in the age of AI from the CEO of Scout, @EthanArpi</media:title>
+   <media:content url="https://www.youtube.com/v/G9NP03gQGxE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/G9NP03gQGxE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>&quot;What you have as a business and as an e-commerce retailer is your data. That's the one thing you possess that other people don't. Whether it's your inventory levels, SKU information, shipping times... making that machine readable feels like it's going to be really important.&quot;</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="689"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:g7hLohl4a5o</id>
+  <yt:videoId>g7hLohl4a5o</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>UPF/SPF in your clothes? Survey says....</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/g7hLohl4a5o"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-10-13T22:36:14+00:00</published>
+  <updated>2026-11-30T03:53:49+00:00</updated>
+  <media:group>
+   <media:title>UPF/SPF in your clothes? Survey says....</media:title>
+   <media:content url="https://www.youtube.com/v/g7hLohl4a5o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/g7hLohl4a5o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Josh and Madeline make predictions about the future of the Sunscreen industry.</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="209"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JZxoaZJOHkM</id>
+  <yt:videoId>JZxoaZJOHkM</yt:videoId>
+  <yt:channelId>UCBZ2His5V_nTxXtBc4cxeUA</yt:channelId>
+  <title>Everyone is using AI to find stuff. The agentic conversion experience has been slow to follow.</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/JZxoaZJOHkM"/>
+  <author>
+   <name>First Press by Press On Ventures</name>
+   <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
+  </author>
+  <published>2026-10-13T22:33:04+00:00</published>
+  <updated>2026-11-13T16:36:48+00:00</updated>
+  <media:group>
+   <media:title>Everyone is using AI to find stuff. The agentic conversion experience has been slow to follow.</media:title>
+   <media:content url="https://www.youtube.com/v/JZxoaZJOHkM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JZxoaZJOHkM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ethan Arpi at Scout is uniquely thinking about personalized product recommendations users can act on.</media:description>
+   <media:community>
+    <media:starRating count="11" average="5.00" min="1" max="5"/>
+    <media:statistics views="150"/>
    </media:community>
   </media:group>
  </entry>
@@ -77,7 +314,7 @@ First Press is a video podcast from Press On Ventures, an operator-led early-sta
    <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
   </author>
   <published>2026-10-12T18:50:41+00:00</published>
-  <updated>2026-10-15T20:08:25+00:00</updated>
+  <updated>2026-11-25T22:15:31+00:00</updated>
   <media:group>
    <media:title>Building with Purpose with Cofertility CEO Lauren Makler | First Press Ep. 03</media:title>
    <media:content url="https://www.youtube.com/v/xf7NtIhOOBU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -93,8 +330,8 @@ Cofertility is a Press On Ventures portfolio company.
 
 First Press is a video podcast from Press On Ventures, an operator-led early-stage fund investing in consumer brands. Each episode features founders, operators, and category deep dives on where consumer is going next.</media:description>
    <media:community>
-    <media:starRating count="2" average="5.00" min="1" max="5"/>
-    <media:statistics views="46"/>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="410"/>
    </media:community>
   </media:group>
  </entry>
@@ -109,7 +346,7 @@ First Press is a video podcast from Press On Ventures, an operator-led early-sta
    <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
   </author>
   <published>2026-09-23T18:17:05+00:00</published>
-  <updated>2026-10-24T14:41:18+00:00</updated>
+  <updated>2026-11-29T17:05:22+00:00</updated>
   <media:group>
    <media:title>Sunscreen as Everyday Skincare | First Press Ep. 02</media:title>
    <media:content url="https://www.youtube.com/v/H7JmPiBCZG0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -122,8 +359,8 @@ Learn more about Press On Ventures: https://presson.vc
 
 First Press is a video podcast from Press On Ventures, an operator-led early-stage fund investing in consumer brands. Each episode features founders, operators, and category deep dives on where consumer is going next.</media:description>
    <media:community>
-    <media:starRating count="2" average="5.00" min="1" max="5"/>
-    <media:statistics views="26"/>
+    <media:starRating count="11" average="5.00" min="1" max="5"/>
+    <media:statistics views="288"/>
    </media:community>
   </media:group>
  </entry>
@@ -138,7 +375,7 @@ First Press is a video podcast from Press On Ventures, an operator-led early-sta
    <uri>https://www.youtube.com/channel/UCBZ2His5V_nTxXtBc4cxeUA</uri>
   </author>
   <published>2026-09-23T17:44:14+00:00</published>
-  <updated>2026-10-24T14:36:58+00:00</updated>
+  <updated>2026-11-15T23:49:29+00:00</updated>
   <media:group>
    <media:title>Agentic Shopping with Scout CEO Ethan Arpi | First Press Ep. 01</media:title>
    <media:content url="https://www.youtube.com/v/yPCRd2nWH_Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -152,8 +389,8 @@ Learn more about Press On Ventures: https://presson.vc
 
 First Press is a video podcast from Press On Ventures, an operator-led early-stage fund investing in consumer brands. Each episode features founders, operators, and category deep dives on where consumer is going next.</media:description>
    <media:community>
-    <media:starRating count="5" average="5.00" min="1" max="5"/>
-    <media:statistics views="104"/>
+    <media:starRating count="45" average="5.00" min="1" max="5"/>
+    <media:statistics views="1259"/>
    </media:community>
   </media:group>
  </entry>

@@ -17,6 +17,8 @@ export const OVERRIDES: Record<string, Partial<Episode>> = {
     guest: { name: 'Lauren Makler', role: 'Co-Founder & CEO, Cofertility' },
     portfolioSlug: 'cofertility',
   },
+  // Ep. 06 — Influencer marketing with Poster Child CEO James Brownstein
+  KxoGPIOfbv4: { topic: 'Founders', guest: { name: 'James Brownstein', role: 'CEO, Poster Child' } },
   // Ep. 05 — AEO deep dive with Jake Makler
   islpUulylHQ: { topic: 'Founders', guest: { name: 'Jake Makler' } },
   // Ep. 04 — Willie Litvack on building and investing at Press On Ventures (added by Madeline 2026-11-04)
