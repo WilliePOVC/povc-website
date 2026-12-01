@@ -26,6 +26,7 @@ export function parseEpisodeNumber(title: string): number | null {
 export function cleanTitle(title: string, show = SHOW_NAME): string {
   const esc = show.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return title
+    .replace(/\u{1D5A8}/gu, '|') // YouTube titles sometimes use the math-sans 𝖨 as a separator
     .replace(EP_RE, '')
     .replace(new RegExp(esc, 'ig'), '')
     .replace(/\s*[|·]\s*(?=[|·]|$)/g, '')
