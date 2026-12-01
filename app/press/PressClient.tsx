@@ -30,7 +30,7 @@ export default function PressClient({ pressItems, featuredPubs }: Props) {
         <section className="section" style={{ paddingTop: 'clamp(30px, 5vw, 56px)' }}>
           <div className="container">
               {PRESS_SPOTLIGHT && (
-                <a href={PRESS_SPOTLIGHT.url} target="_blank" rel="noopener noreferrer" className={`${blog.featured} reveal`}>
+                <a href={PRESS_SPOTLIGHT.url} target="_blank" rel="noopener noreferrer" className={`${blog.featured} ${blog.featWide} reveal`}>
                   <div className={blog.featMain}>
                     <div className={blog.blFlag}>
                       <span className={blog.blFlagDot} />

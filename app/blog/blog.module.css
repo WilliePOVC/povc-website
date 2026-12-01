@@ -121,6 +121,20 @@
   font-weight: 600;
 }
 
+/* Press spotlight: lock to the blog feature's wide shape (1150x417 at desktop). */
+@media (min-width: 821px) {
+  .featWide { aspect-ratio: 1150 / 417; }
+  .featWide .featMain { overflow: hidden; }
+  .featWide .featTitle {
+    font-size: clamp(1.6rem, 2.5vw, 2.25rem);
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .featWide .featExcerpt {
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .featWide .featFoot { padding-top: 18px; }
+}
+
 @media (max-width: 820px) {
   .featured { grid-template-columns: 1fr; }
   .featSide { min-height: 180px; order: -1; }
