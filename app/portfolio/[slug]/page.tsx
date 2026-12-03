@@ -34,7 +34,9 @@ export default async function CompanyPage({ params }: Props) {
 
   const { prev, next } = getAdjacentCompanies(slug);
   const mono = company.name.replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase();
-  const pressItems = FALLBACK_PRESS_ITEMS.filter((p) => p.company === company.name);
+  // Notion company names can differ slightly from the site's ("Jacob Bars" vs "Jacob Bar").
+  const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '').replace(/s$/, '');
+  const pressItems = FALLBACK_PRESS_ITEMS.filter((p) => norm(p.company) === norm(company.name));
   const keys = [company.slug, company.slug.split('-')[0]];
   const blogPosts = FALLBACK_BLOG.filter((b) => keys.some((k) => b.url.includes(`why-were-backing-${k}`)));
 
