@@ -338,6 +338,7 @@ export const PRESS_SPOTLIGHT: { pub: string; author: string; date: string; title
 };
 
 export const FALLBACK_PRESS_ITEMS: PressItem[] = [
+  { pub: 'Forbes', date: 'Dec 2026', dateISO: '2026-12-03', title: "How College Dropout Jake Levy Built ‘The World's Cleanest Protein Bar’ | 30 Under 30 2027", company: 'Jacob Bars', url: 'https://www.youtube.com/watch?v=i1BnMl5NLzE' },
   { pub: 'Forbes', date: 'Dec 2026', dateISO: '2026-12-03', title: "Meet The 23-Year-Old Dropout Behind The World's Cleanest Protein Bar", company: 'Jacob Bars', url: 'https://www.forbes.com/sites/chloesorvino/2026/12/03/meet-the-23-year-old-dropout-behind-the-worlds-cleanest-protein-bar/' },
   { pub: 'Forbes', date: 'Nov 2026', dateISO: '2026-11-16', title: 'SquadUP Cofounder Launches New $15 Million AI-Centric Consumer Venture Fund, Press On', company: 'Press On Ventures', url: 'https://www.forbes.com/sites/andrewwatman/2026/11/16/squadup-cofounder-launches-new-15-million-ai-centric-consumer-venture-fund-press-on/' },
   { pub: 'TechCrunch', date: 'Nov 2026', dateISO: '2026-11-11', title: 'Siri co-founder backs Helix for its voice ID tech', company: 'Helix.ID', url: 'https://techcrunch.com/2026/11/11/siri-co-founder-backs-helix-for-its-voice-id-tech/' },
