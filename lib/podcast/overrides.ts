@@ -18,6 +18,8 @@ export const OVERRIDES: Record<string, Partial<Episode>> = {
     portfolioSlug: 'cofertility',
   },
   // Ep. 06 — Influencer marketing with Poster Child CEO James Brownstein
+  // Ep. 07 — Resiliency with Jacob Bar CEO Jake Levy (added 2026-12-14)
+  cwVKhmNI4RM: { topic: 'Founders', guest: { name: 'Jake Levy', role: 'CEO, Jacob Bar' } },
   KxoGPIOfbv4: { topic: 'Founders', guest: { name: 'James Brownstein', role: 'CEO, Poster Child' } },
   // Ep. 05 — AEO deep dive with Jake Makler
   islpUulylHQ: { topic: 'Founders', guest: { name: 'Jake Makler' } },

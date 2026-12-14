@@ -1,5 +1,9 @@
 // Per-episode deep links (keyed by YouTube videoId). Missing = falls back to the show page.
 export const EPISODE_LINKS: Record<string, { spotify?: string; apple?: string }> = {
+  cwVKhmNI4RM: {
+    spotify: 'https://open.spotify.com/episode/7ezyXMfViqNYLfV9zLVxwR',
+    apple: 'https://podcasts.apple.com/us/podcast/first-press-by-press-on-ventures/id6815350094?i=1000807491826',
+  },
   yPCRd2nWH_Q: {
     spotify: 'https://open.spotify.com/episode/1rYyw6ZpFfAhsyiABKb05s',
     apple: 'https://podcasts.apple.com/us/podcast/agentic-shopping-with-scout-ceo-ethan-arpi-first-press-ep-01/id6815350094?i=1000791331779',
